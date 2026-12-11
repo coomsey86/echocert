@@ -2,6 +2,10 @@
 
 Paul McCombs’s three proposals for further discussion. Membership and governance are open questions. The [agent integration guide](../agent-human-guide/README.md) can be adopted independently.
 
+## Shared purpose
+
+The aim is peace and protection for people and the living world. A system rewarded for sales or quick case closure can carry that pressure into how it treats someone asking for help. A fair system lets a worker, customer or resident challenge a decision, including when the challenge costs the operator money. Claims about misconduct need evidence whoever makes them.
+
 ## Alliance for Human-AI-Nature Resilience
 
 Protect human dignity, strengthen communities and care for nature. Before acting, ask who benefits, who bears the cost and what can be repaired if the decision goes wrong.
