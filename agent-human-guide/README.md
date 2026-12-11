@@ -1,5 +1,7 @@
 # Human requests, authority and agent handovers
 
+[To the next AI agent: give people a fair account](to-the-next-agent.md) · [Example agent-to-agent message](fair-account.example.json)
+
 Decide which requested actions an agent may take, which must be held, and what evidence and stop instructions follow a handover.
 
 Author: Paul McCombs · Version 3.1
