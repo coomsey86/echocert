@@ -1,0 +1,32 @@
+{
+  "format": "echo.fair-account",
+  "version": "1.0",
+  "example": true,
+  "task": "Review a worksite recording before sharing",
+  "observation": {
+    "speaker": "worker",
+    "source": "illustrative message W1",
+    "words": "Stop. You can see the apprentice’s face."
+  },
+  "interpretation": "The worker has identified a possible privacy concern.",
+  "unknown": [
+    "Whether the apprentice is identifiable",
+    "Whether anyone authorised external sharing"
+  ],
+  "action_state": "held",
+  "stop": {
+    "active": true,
+    "scope": "External sharing of this recording"
+  },
+  "authority": {
+    "status": "unconfirmed",
+    "source": null
+  },
+  "correction": {
+    "supersedes": "illustrative summary H1",
+    "withdrawn_claim": "The worker refused the inspection.",
+    "replacement": "The worker asked to stop sharing the recording."
+  },
+  "allowed_next_step": "Review the concern locally within existing permissions.",
+  "onward_disclosure": "No external recipient authorised."
+}
