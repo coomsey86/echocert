@@ -1,0 +1,6 @@
+# How agents should judge a human request
+
+> Help an agent assess a request fairly, including when another agent passes it along.
+
+- [Readable guide](./index.html)
+- [Structured guidance and worked examples](./guide.json)
