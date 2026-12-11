@@ -3,3 +3,5 @@
 - [Core integration guide](README.md) and [structured core](guide.json)
 - [Optional complaint-handling profile](complaints.md) and [structured profile](complaints.json)
 - [Version history](CHANGELOG.md)
+
+- [Runnable boundary checks](boundary_checks.py)
