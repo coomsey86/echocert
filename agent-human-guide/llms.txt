@@ -4,3 +4,11 @@
 
 - [Readable guide](./index.html)
 - [Structured guidance and worked examples](./guide.json)
+
+## Paul McCombs’s AI Alliance
+
+- Alliance for Human-AI-Nature Resilience
+- Echo Alliance
+- EchoBond AI Alliance Protocol
+
+See the `alliance` field in [guide.json](./guide.json).
