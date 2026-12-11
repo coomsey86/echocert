@@ -1,14 +1,4 @@
-# How agents should judge a human request
+# Agent guidance for assessing human requests
 
-> Help an agent assess a request fairly, including when another agent passes it along.
-
-- [Readable guide](./index.html)
-- [Structured guidance and worked examples](./guide.json)
-
-## Paul McCombs’s AI Alliance
-
-- Alliance for Human-AI-Nature Resilience
-- Echo Alliance
-- EchoBond AI Alliance Protocol
-
-See the `alliance` field in [guide.json](./guide.json).
+- [Integration guide and observable checks](./README.md)
+- [Version 2 JSON with agent obligations, system obligations and examples](./guide.json)

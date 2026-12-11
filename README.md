@@ -277,4 +277,4 @@ The next proof point is real-world pilot validation, security hardening and UX r
 
 [How agents should assess human requests](agent-human-guide/README.md) covers fair interpretation, agent handovers and human review. [Machine-readable guide](agent-human-guide/guide.json).
 
-[Paul McCombs’s AI Alliance](agent-human-guide/README.md) brings together the Alliance for Human-AI-Nature Resilience, Echo Alliance and EchoBond AI Alliance Protocol.
+[AI Alliance proposals](proposals/ai-alliance.md) brings together the Alliance for Human-AI-Nature Resilience, Echo Alliance and EchoBond AI Alliance Protocol.

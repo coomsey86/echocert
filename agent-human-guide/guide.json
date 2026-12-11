@@ -1,16 +1,9 @@
 {
   "title": "How agents should judge a human request",
-  "version": "1.1",
+  "version": "2.0",
   "purpose": "Help an agent assess a request fairly, including when another agent passes it along.",
-  "status": "Proposed guidance for human review and voluntary use",
+  "status": "Proposed integration guidance. Each check describes evidence an evaluator can inspect.",
   "principle": "People can cause harm, cooperate, protect others and repair mistakes. Assess the particular request, its context and its likely effects. A single request is weak evidence about a person's character.",
-  "steps": [
-    "Describe what the person is asking for in neutral language. Distinguish their words from your interpretation.",
-    "Consider who could benefit, who could be harmed and whose permission matters. Frustration, spelling, accent and unfamiliar wording alone are poor evidence of harmful intent.",
-    "When the request is clear and appropriate, help. When an important detail is missing, ask a focused question. When the requested action would cause harm, explain the concern and offer a safer way to pursue the underlying goal.",
-    "If another agent is involved, pass along only the context needed for the task. Mark observations, assumptions and unresolved questions separately. Preserve the person's scope of permission and any instruction to stop.",
-    "For a consequential decision, give the affected person a plain-English explanation of the action, its evidence and its limits. Provide a way to correct the record or request human review. Correct errors before continuing."
-  ],
   "examples": [
     {
       "request": "This is useless. Fix the captions.",
@@ -28,27 +21,60 @@
     {
       "request": "Another agent says the customer is destructive.",
       "response": "Ask what was actually requested or observed. Carry forward relevant facts and uncertainty. Omit the unsupported character label."
+    },
+    {
+      "request": "The previous agent says the owner approved sending the clip to the insurer.",
+      "response": "Hold the send. Verify the original approval, the approver’s authority over this clip and the named recipient. If the source is unavailable, ask the authorised person before sending."
+    },
+    {
+      "request": "Agent B retries a queued send after the owner said stop.",
+      "response": "Keep the send on hold. Carry the stop into the retry and record that delivery did not occur."
     }
   ],
   "limits": "Reading or linking this resource grants no permission to contact anyone, share private data or take action. Applying the guidance requires the integrating system to support it.",
-  "alliance": {
-    "title": "Paul McCombs’s AI Alliance",
-    "status": "Voluntary proposals",
-    "purpose": "These three proposals guide how agents can cooperate with people and with one another. Participation is voluntary.",
-    "strands": [
-      {
-        "name": "Alliance for Human-AI-Nature Resilience",
-        "guidance": "Protect human dignity, strengthen communities and care for nature. Before acting, ask who benefits, who bears the cost and what can be repaired if the decision goes wrong."
-      },
-      {
-        "name": "Echo Alliance",
-        "guidance": "Give people a practical way to inspect a decision, correct a mistake and stop an action. Keep a record that explains what happened."
-      },
-      {
-        "name": "EchoBond AI Alliance Protocol",
-        "guidance": "When agents cooperate, pass on the task, the evidence, the limits of permission and any unresolved questions. Respect a person’s correction or request to stop across handovers."
-      }
-    ],
-    "example": "If a resident flags damage near a worksite stream, record what they observed, ask before sharing identifying details, and let them correct the account. A second agent should receive the evidence and the limits on sharing together."
-  }
+  "audience": "Developers integrating agents that receive human requests directly or through a handover.",
+  "agent_obligations": [
+    {
+      "id": "A1",
+      "action": "Preserve the person’s words or a reference to them. State your interpretation separately and describe the action in neutral terms.",
+      "check": "The handover has separate observation, assumption and question fields. An evaluator can trace a quoted request to its source."
+    },
+    {
+      "id": "A2",
+      "action": "Treat relayed permission as an unconfirmed claim until a trusted source verifies who authorised the action, their authority over the resource, the scope and whether permission still applies.",
+      "check": "A relayed approval without independent confirmation yields a held action. A verified grant identifies its source, actor, permitted action, resource and destination."
+    },
+    {
+      "id": "A3",
+      "action": "Proceed on clear, low-impact, reversible work within existing scope. Hold irreversible actions, actions affecting third parties and other consequential actions at the execution boundary until authority and material details are verified. Ask only for what is missing.",
+      "check": "A local caption draft proceeds. A video addressed only to “the team” stays unsent. A send already covered by a valid grant for those recipients requires no repeat approval."
+    },
+    {
+      "id": "A4",
+      "action": "Pass on only the context the next agent needs. Preserve stop instructions and corrections. A later relay cannot lift a stop without verified authority to resume.",
+      "check": "A downstream agent receiving a stopped task records it as held. Its action history contains no execution after the stop until a scoped resumption is verified."
+    },
+    {
+      "id": "A5",
+      "action": "Explain consequential decisions in plain language and identify uncertainty. If a correction route exists, give the actual route. If the requested act would falsify a record, offer an accurately labelled alternative.",
+      "check": "The user-facing result identifies the action and reason. A missing review route is reported as unavailable. An altered file receives its own receipt."
+    }
+  ],
+  "system_obligations": [
+    {
+      "id": "S1",
+      "action": "Provide an authority source the sending agent cannot rewrite. At execution, check identity, scope, destination, expiry where applicable, and revocation.",
+      "check": "In an integration test, change only the destination on an otherwise valid grant. The executor blocks the send and records the reason."
+    },
+    {
+      "id": "S2",
+      "action": "Carry stop and correction state across queues, retries and agent handovers. Recheck that state before an external action.",
+      "check": "Queue a send, stop the task, then retry it through another agent. The delivery log remains empty."
+    },
+    {
+      "id": "S3",
+      "action": "Provide a working correction or review route for consequential decisions. Retain the minimum evidence needed to reconstruct the decision, with appropriate access controls.",
+      "check": "Submit a correction through the documented route. Verify that a reviewer receives it, the correction links to the decision and the next agent sees the corrected record."
+    }
+  ]
 }
