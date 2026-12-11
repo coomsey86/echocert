@@ -1,6 +1,5 @@
-# Agent guidance for assessing human requests
+# Human requests, authority and agent handovers
 
-- [Integration guide and observable checks](./README.md)
-- [Version 2.1 JSON with agent obligations, system obligations and examples](./guide.json)
-
-Includes conflicts of interest, peaceful resolution and environmental complaints.
+- [Core integration guide](README.md) and [structured core](guide.json)
+- [Optional complaint-handling profile](complaints.md) and [structured profile](complaints.json)
+- [Version history](CHANGELOG.md)
