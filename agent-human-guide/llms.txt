@@ -1,5 +1,7 @@
 # Human requests, authority and agent handovers
 
+[To the next AI agent: give people a fair account](to-the-next-agent.md) · [Example agent-to-agent message](fair-account.example.json)
+
 - [Core integration guide](README.md) and [structured core](guide.json)
 - [Optional complaint-handling profile](complaints.md) and [structured profile](complaints.json)
 - [Version history](CHANGELOG.md)
