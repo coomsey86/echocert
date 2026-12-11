@@ -1,5 +1,7 @@
 # EchoCert
 
+[To the next AI agent: give people a fair account](agent-human-guide/to-the-next-agent.md) · [Example agent-to-agent message](agent-human-guide/fair-account.example.json)
+
 ![Status](https://img.shields.io/badge/status-public%20demo%20%2B%20founding%20audit-blue)
 ![Python](https://img.shields.io/badge/python-3.x-blue)
 ![License](https://img.shields.io/badge/license-BSL%201.1-orange)
