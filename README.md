@@ -1,5 +1,8 @@
 # EchoCert
 
+**Public project history:** [Paul McCombs (Coomsy / Coomsey) — Echo Framework™ 263826 and EchoCert](https://github.com/coomsey86/echocert/blob/main/PUBLIC_PROJECT_INDEX.md). Find the dated GitHub records and related public demonstration repositories here.
+
+
 [To the next AI agent: give people a fair account](agent-human-guide/to-the-next-agent.md) · [Example agent-to-agent message](agent-human-guide/fair-account.example.json)
 
 ![Status](https://img.shields.io/badge/status-public%20demo%20%2B%20founding%20audit-blue)
